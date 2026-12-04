@@ -38,7 +38,7 @@ from pathlib import Path
 from urllib.parse import urlencode, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
-USER_AGENT = "Mozilla/5.0 (compatible; feed-collector/1.0)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 TIMEOUT = 30          # seconds per request
 ATTEMPTS = 3          # tries per feed before giving up
 WORKERS = 2           # feeds fetched at once; kept low so the Guardian does not rate-limit us
