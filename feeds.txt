@@ -132,5 +132,8 @@ https://www.independent.co.uk/news/uk/rss
 # Google News (UK top stories)
 https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en
 
+# City AM
+https://www.cityam.com/feed/
+
 # Yahoo News
 https://news.yahoo.com/rss/
