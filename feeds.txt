@@ -135,5 +135,8 @@ https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en
 # City AM
 https://www.cityam.com/feed/
 
+# HEPI
+https://www.hepi.ac.uk/feed
+
 # Yahoo News
 https://news.yahoo.com/rss/
