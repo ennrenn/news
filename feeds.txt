@@ -140,3 +140,15 @@ https://www.hepi.ac.uk/feed
 
 # Yahoo News
 https://news.yahoo.com/rss/
+
+# Wonke
+https://wonkhe.com/feed
+
+# Accountancy Age
+https://accountancyage.com/feed
+
+# EdTech Digest
+https://www.edtechdigest.com/feed
+
+# Legal Cheek
+https://www.legalcheek.com/feed
